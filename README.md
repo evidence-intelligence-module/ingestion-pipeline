@@ -46,7 +46,7 @@ flowchart LR
     style EIM stroke-dasharray: 5 5
 ```
 
-Full detail: [`../platform/02-ingestion-pipeline.md`](https://github.com/evidence-intelligence-module/platform/blob/master/02-ingestion-pipeline.md)).
+Full detail: [`../platform/02-ingestion-pipeline.md`](https://github.com/evidence-intelligence-module/platform/blob/master/02-ingestion-pipeline.md).
 
 ## Status
 
