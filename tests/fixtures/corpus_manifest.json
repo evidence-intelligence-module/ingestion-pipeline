@@ -1,0 +1,26 @@
+[
+  {
+    "scene_id": "scene-001",
+    "provenance": {
+      "source_dataset": "fixture-sentinel-2",
+      "acquisition_date": "2026-07-01"
+    },
+    "feature_values": {
+      "ndvi_deviation": 0.4,
+      "rainfall_anomaly": -0.1,
+      "temperature_anomaly": 0.2
+    }
+  },
+  {
+    "scene_id": "scene-002",
+    "provenance": {
+      "source_dataset": "fixture-sentinel-1",
+      "acquisition_date": "2026-07-02"
+    },
+    "feature_values": {
+      "ndvi_deviation": 0.6,
+      "soil_moisture_deviation": -0.3,
+      "vh_vv_backscatter_deviation": 0.1
+    }
+  }
+]

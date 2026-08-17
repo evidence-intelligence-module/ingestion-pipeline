@@ -54,3 +54,5 @@ Phase 0 design only. The training-data source and label question — including
 whether historical CCE outcomes may be used — gates everything else and is
 still open; see the platform README's "Open decisions" table. No
 implementation yet.
+
+Concrete Phase 0 implementation plan: [`PHASE0.md`](./PHASE0.md)
